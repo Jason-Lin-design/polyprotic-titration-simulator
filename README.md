@@ -47,7 +47,8 @@ $$f(\text{pH}) = 10^{-\text{pH}} - \frac{K_w}{10^{-\text{pH}}} + \sum_{k} z_k C_
 * **緩衝容量（Buffer Capacity, $\beta$）**：衡量溶液抵抗酸鹼加入使 pH 變化的能力：
   $$\beta = \left\vert{}\frac{dC_b}{d\text{pH}}\right\vert{}, \qquad C_b = \frac{C_{\text{titrant}} \cdot V}{V_0}$$
 * **實驗誤差評估指標**：將理論曲線透過線性內插至實驗體積點得到預測值 $\hat{y}_i$，與實測值 $y_i$ 計算：
-  $$\text{RMSE} = \sqrt{\frac{1}{N}\sum_{i=1}^{N}(y_i - \hat{y}_i)^2}, \qquad \text{MAE} = \frac{1}{N}\sum_{i=1}^{N}\vert{}y_i - \hat{y}_i\vert{}$$
+
+$$\text{RMSE} = \sqrt{\frac{1}{N}\sum_{i=1}^{N}\left(y_i - \hat{y}_i\right)^2}, \qquad \text{MAE} = \frac{1}{N}\sum_{i=1}^{N}\left|y_i - \hat{y}_i\right|$$
 
 ---
 
